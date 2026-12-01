@@ -190,9 +190,9 @@ export default function LandingPage() {
         </div>
       ) : null}
 
-      <section className="relative z-10 bg-background px-4 py-12 sm:px-6 sm:py-16">
-        <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-16">
-          <div className="relative h-[300px] aspect-video sm:h-[400px] sm:aspect-square lg:h-auto lg:aspect-auto">
+      <section className="relative z-10 bg-background px-4 py-8 sm:px-6 sm:py-16">
+        <div className="mx-auto grid min-w-0 max-w-7xl items-center gap-6 sm:gap-8 lg:grid-cols-2 lg:gap-16">
+          <div className="relative aspect-[4/3] w-full min-w-0 sm:aspect-square lg:aspect-auto lg:h-[520px]">
             {/* Collage elements */}
             <div className="absolute top-0 left-0 w-2/3 aspect-[4/5] bg-muted/20 overflow-hidden shadow-2xl z-20 group hover:scale-[1.02] transition-transform duration-700 rounded-sm">
               <img src="/images/redesign/hero.png" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
@@ -208,15 +208,15 @@ export default function LandingPage() {
             </div>
           </div>
 
-          <div className="space-y-8">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-foreground leading-[0.9]">
+          <div className="min-w-0 space-y-5 sm:space-y-8">
+            <h2 className="text-3xl font-normal leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
               Creativity <span className="block text-muted-foreground">powered</span> <span className="italic font-light text-foreground">by fandom</span>
             </h2>
             <p className="max-w-lg text-base text-muted-foreground leading-relaxed">
               Pasive is more than a platform. It's an ecosystem for creators to build deep, direct relationships with their most passionate audience.
             </p>
-            <div className="flex items-center gap-6 pt-4">
-              <Link href="/about" className="group flex items-center gap-2 text-lg font-medium text-foreground transition-colors hover:text-foreground">
+            <div className="flex items-center gap-4 pt-2 sm:gap-6 sm:pt-4">
+              <Link href="/about" className="group flex w-fit max-w-full items-center gap-2 text-base font-medium text-foreground transition-colors hover:text-foreground sm:text-lg">
                 Learn our mission <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
