@@ -86,6 +86,21 @@ export default function DashboardDiscoverySections({ isHome = false }: { isHome?
     return Array.from(categories).sort().slice(0, 12)
   }, [users])
 
+  const topicColors = [
+    'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+    'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+    'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
+    'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
+    'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
+    'linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)',
+    'linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)',
+    'linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%)',
+    'linear-gradient(135deg, #fd7043 0%, #ffb300 100%)',
+    'linear-gradient(135deg, #00c9ff 0%, #92fe9d 100%)',
+    'linear-gradient(135deg, #fc5c7d 0%, #6a3093 100%)',
+    'linear-gradient(135deg, #f7971e 0%, #ffd200 100%)',
+  ]
+
   if (loading) return <DiscoverySkeleton />
   if (users.length === 0) return null
 
@@ -197,16 +212,21 @@ export default function DashboardDiscoverySections({ isHome = false }: { isHome?
               </div>
               <ScrollArea className="w-full whitespace-nowrap">
             <div className="flex w-max space-x-3 pb-4">
-              {topics.map((topic) => (
+              {topics.map((topic, i) => (
                 <Link
                   key={topic}
                   href={`/dashboard/discovery/${encodeURIComponent(topic)}`}
                   className="block flex-shrink-0"
                 >
-                  <div className="relative aspect-video w-[180px] overflow-hidden rounded-2xl bg-muted">
-                    <div className="absolute inset-0 bg-primary/5" />
+                  <div
+                    style={{ background: topicColors[i % topicColors.length] }}
+                    className="relative w-[180px] aspect-video rounded-2xl overflow-hidden"
+                  >
+                    {/* subtle noise/shimmer overlay */}
+                    <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg width=\'40\' height=\'40\' viewBox=\'0 0 40 40\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'20\' cy=\'20\' r=\'1\'/%3E%3C/g%3E%3C/svg%3E")', backgroundSize: '20px 20px' }} />
+                    {/* title pinned to bottom-left */}
                     <div className="absolute bottom-0 left-0 right-0 p-3">
-                      <span className="line-clamp-2 text-[13px] font-bold leading-tight text-foreground">
+                      <span className="text-white text-[13px] font-bold leading-tight drop-shadow-sm line-clamp-2">
                         {topic}
                       </span>
                     </div>

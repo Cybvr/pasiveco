@@ -18,6 +18,7 @@ import { toast } from 'sonner';
 import PixelTracker from '@/components/common/PixelTracker';
 import { CartProvider, useCart } from '@/context/CartContext';
 import CartDrawer from '@/components/cart/CartDrawer';
+import { ShoppingCart } from 'lucide-react';
 
 export default function StorefrontLayoutClient({ username, children }: { username: string; children: React.ReactNode }) {
   const pathname = usePathname();
@@ -140,7 +141,7 @@ function StorefrontContent({
   isShareModalOpen, setIsShareModalOpen, isGiftModalOpen, setIsGiftModalOpen,
   handleMessageClick, pathname, coverImage, children 
 }: any) {
-  const { setIsOpen: setIsCartOpen, isOpen: isCartOpen } = useCart();
+  const { cartCount, setIsOpen: setIsCartOpen, isOpen: isCartOpen } = useCart();
 
   return (
     <div className="min-h-screen bg-background">
@@ -151,7 +152,18 @@ function StorefrontContent({
           <Menu className="w-4 h-4 text-white drop-shadow-md" />
         </button>
         <div className="flex items-center gap-2 pointer-events-auto">
-          <button onClick={() => setIsShareModalOpen(true)} className="p-2 rounded-lg bg-background/20 backdrop-blur-md hover:bg-background/40 transition-colors pointer-events-auto" aria-label="Share profile">
+          <button 
+            onClick={() => setIsCartOpen(true)} 
+            className="relative p-2 rounded-lg bg-background/20 backdrop-blur-md hover:bg-background/40 transition-colors pointer-events-auto"
+          >
+            <ShoppingCart className="w-4 h-4 text-white" />
+            {cartCount > 0 && (
+              <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground shadow-sm">
+                {cartCount}
+              </span>
+            )}
+          </button>
+          <button onClick={() => setIsShareModalOpen(true)} className="p-2 rounded-lg bg-background/20 backdrop-blur-md hover:bg-background/40 transition-colors pointer-events-auto">
             <Share2 className="w-4 h-4 text-white" />
           </button>
         </div>

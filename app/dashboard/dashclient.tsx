@@ -17,8 +17,6 @@ function getDashboardPageTitle(pathname: string) {
 
   const routes: Array<{ match: (path: string) => boolean; title: string }> = [
     { match: (path) => path === "/dashboard", title: "Dashboard" },
-    { match: (path) => path === "/dashboard/ecommerce", title: "eCommerce Home" },
-    { match: (path) => path === "/dashboard/finance/invoices", title: "Invoices" },
     { match: (path) => path === "/dashboard/analytics", title: "Analytics" },
     { match: (path) => path === "/dashboard/audience", title: "Audience" },
     { match: (path) => path === "/dashboard/bookings", title: "Bookings" },
