@@ -48,16 +48,25 @@ interface NavItem {
 const DASHBOARD_PRIMARY_NAV_ITEMS: NavItem[] = [
   { href: '/dashboard', icon: Home, label: 'Home' },
   {
-    href: '/dashboard/products',
+    href: '/dashboard/ecommerce',
     icon: ShoppingBag,
-    label: 'Store',
+    label: 'eCommerce',
     subItems: [
+      { href: '/dashboard/ecommerce', icon: Home, label: 'Home' },
       { href: '/dashboard/products', icon: Package, label: 'Products' },
       { href: '/dashboard/edit', icon: Palette, label: 'Storefront' },
-      { href: '/dashboard/earnings', icon: Coins, label: 'Earnings' },
       { href: '/dashboard/customers', icon: Users, label: 'Customers' },
       { href: '/dashboard/analytics', icon: BarChart, label: 'Analytics' },
       { href: '/dashboard/manager', icon: Bot, label: 'Business Manager' },
+    ],
+  },
+  {
+    href: '/dashboard/earnings',
+    icon: Coins,
+    label: 'Finance',
+    subItems: [
+      { href: '/dashboard/earnings', icon: Coins, label: 'Earnings' },
+      { href: '/dashboard/finance/invoices', icon: FileText, label: 'Invoices' },
     ],
   },
   { href: '/dashboard/messages', icon: Mail, label: 'Messages' },

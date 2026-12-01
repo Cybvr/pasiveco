@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { ComponentType, useEffect, useMemo, useState } from 'react'
 import { usePathname, useRouter } from '@/i18n/routing'
-import { ArrowLeft, BarChart, Blend, CalendarDays, ChevronDown, ChevronRight, Coins, Home, LifeBuoy, LogOut, Mail, MessageSquare, Package, Palette, Save, ShoppingBag, Users, Zap, Bot, LucideIcon, Lock } from 'lucide-react'
+import { ArrowLeft, BarChart, Blend, CalendarDays, ChevronDown, ChevronRight, Coins, FileText, Home, LifeBuoy, LogOut, Mail, MessageSquare, Package, Palette, Save, ShoppingBag, Users, Zap, Bot, LucideIcon, Lock } from 'lucide-react'
 import { auth } from '@/lib/firebase'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
@@ -20,6 +20,8 @@ import { CurrencySelector } from '@/components/currency-selector'
 
 const pageTitles: Record<string, string> = {
   '/dashboard': 'Home',
+  '/dashboard/ecommerce': 'eCommerce Home',
+  '/dashboard/finance/invoices': 'Invoices',
   '/dashboard/edit': 'Storefront',
   '/dashboard/earnings': 'Earnings',
   '/dashboard/bookings': 'Bookings',
@@ -54,16 +56,25 @@ const primaryLinks: QuickLink[] = [
   { href: '/dashboard', label: 'Home', icon: Home },
   { href: '/dashboard/bookings', label: 'Bookings', icon: CalendarDays, isNew: true },
   {
-    href: '/dashboard/products',
-    label: 'Store',
+    href: '/dashboard/ecommerce',
+    label: 'eCommerce',
     icon: ShoppingBag,
     subItems: [
+      { href: '/dashboard/ecommerce', label: 'Home', icon: Home },
       { href: '/dashboard/products', label: 'Products', icon: Package },
       { href: '/dashboard/edit', label: 'Storefront', icon: Palette },
-      { href: '/dashboard/earnings', label: 'Earnings', icon: Coins },
       { href: '/dashboard/customers', label: 'Customers', icon: Users },
       { href: '/dashboard/analytics', label: 'Analytics', icon: BarChart },
       { href: '/dashboard/manager', label: 'Business Manager', icon: Bot },
+    ],
+  },
+  {
+    href: '/dashboard/earnings',
+    label: 'Finance',
+    icon: Coins,
+    subItems: [
+      { href: '/dashboard/earnings', label: 'Earnings', icon: Coins },
+      { href: '/dashboard/finance/invoices', label: 'Invoices', icon: FileText },
     ],
   },
   { href: '/dashboard/messages', label: 'Messages', icon: MessageSquare },
