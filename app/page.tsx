@@ -27,7 +27,6 @@ import {
 import { Button } from "@/components/ui/button"
 import { useAuth } from "@/hooks/useAuth"
 import CurrencyPayoutSection from "@/app/common/website/CurrencyPayoutSection"
-import VibrantSpaceWidget from "@/app/common/website/VibrantSpaceWidget"
 import { getUserCount } from "@/services/userService"
 import CookieConsentBanner from "@/components/common/CookieConsentBanner"
 
@@ -220,41 +219,6 @@ export default function LandingPage() {
                 Learn our mission <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="relative overflow-hidden bg-background px-4 py-12 text-foreground sm:px-6 sm:py-20">
-        <div className="pointer-events-none absolute right-0 top-0 h-full w-1/2 bg-blue-500/10 blur-[150px]" />
-
-        <div className="mx-auto max-w-6xl">
-          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-            <div className="order-2 space-y-7 lg:order-1 lg:space-y-10">
-              <div className="inline-block rounded-sm border border-border px-3 py-1 text-[10px] uppercase tracking-widest text-muted-foreground">
-                Your Space Hub
-              </div>
-              <h2 className="text-[32px] leading-tight tracking-normal text-foreground md:text-[60px]">
-                Build <br /> vibrant <br /> spaces
-              </h2>
-              <p className="max-w-md text-[16px] font-light leading-relaxed text-muted-foreground">
-                Bring your audience together in one place. Your content, discussions, and digital products all delivered directly to your dedicated space.
-              </p>
-              <div className="pt-6 grid grid-cols-2 gap-8">
-                <div className="space-y-2">
-                  <div className="text-3xl font-bold text-foreground">100%</div>
-                  <div className="text-xs uppercase tracking-widest text-muted-foreground">Ownership</div>
-                </div>
-                <div className="space-y-2">
-                  <div className="text-3xl font-bold text-foreground">0</div>
-                  <div className="text-xs uppercase tracking-widest text-muted-foreground">Distractions</div>
-                </div>
-              </div>
-            </div>
-
-            <div className="relative order-1 lg:order-2">
-              <VibrantSpaceWidget />
-            </div>
-
           </div>
         </div>
       </section>
