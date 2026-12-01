@@ -74,8 +74,8 @@ const Header = ({ isMenuOpen = false, setIsMenuOpen = () => {}, overlay = false 
         className={`relative w-full z-[100] transition-colors duration-200 ${transparent ? 'bg-transparent border-none' : 'bg-background border-b'}`}
         onMouseLeave={close}
       >
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="flex items-center justify-between h-14">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          <div className="flex h-14 items-center justify-between">
             <div className="flex items-center gap-5">
 
               {/* Logo */}

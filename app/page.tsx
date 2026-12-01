@@ -96,7 +96,7 @@ export default function LandingPage() {
       </div>
 
       {/* ── Patreon Style Hero ── */}
-      <section className="dark bg-background text-foreground relative h-screen flex flex-col items-center justify-center px-6 pt-20 overflow-hidden">
+      <section className="dark bg-background text-foreground relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-4 py-24 sm:h-screen sm:px-6 sm:py-0">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/redesign/hero.png"
@@ -106,7 +106,7 @@ export default function LandingPage() {
           <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-transparent to-background" />
         </div>
 
-        <div className="relative z-10 max-w-4xl w-full flex flex-col items-center text-center space-y-8">
+        <div className="relative z-10 flex w-full max-w-4xl flex-col items-center space-y-6 text-center sm:space-y-8">
           <h1 className="text-5xl sm:text-7xl md:text-8xl font-normal leading-none sm:leading-[0.85] tracking-tighter text-foreground transition-all">
             <span className="block italic font-light text-muted-foreground">Your house</span>
             <span className="block -mt-1 text-foreground sm:-mt-3">Your rules</span>
@@ -116,11 +116,11 @@ export default function LandingPage() {
             Build a business you own, with direct fan access and native commerce tools.
           </p>
 
-          <div className="flex gap-4">
-            <Button size="lg">
+          <div className="flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
+            <Button size="lg" className="w-full sm:w-auto">
               Get started
             </Button>
-            <Button variant="outline" size="lg">
+            <Button variant="outline" size="lg" className="w-full sm:w-auto">
               How it works
             </Button>
           </div>
@@ -133,8 +133,8 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section className="relative z-10 bg-background py-12">
-        <div className="mx-auto max-w-7xl overflow-x-auto px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <section className="relative z-10 bg-background py-8 sm:py-12">
+        <div className="mx-auto max-w-7xl overflow-x-auto px-4 sm:px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           <div className="flex w-max gap-4">
             {SHORTS_VIDEOS.map((video) => (
               <button
@@ -190,9 +190,9 @@ export default function LandingPage() {
         </div>
       ) : null}
 
-      <section className="px-6 py-16 bg-background relative z-10">
-        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          <div className="relative aspect-video sm:aspect-square lg:aspect-auto h-[400px] lg:h-auto">
+      <section className="relative z-10 bg-background px-4 py-12 sm:px-6 sm:py-16">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-16">
+          <div className="relative h-[300px] aspect-video sm:h-[400px] sm:aspect-square lg:h-auto lg:aspect-auto">
             {/* Collage elements */}
             <div className="absolute top-0 left-0 w-2/3 aspect-[4/5] bg-muted/20 overflow-hidden shadow-2xl z-20 group hover:scale-[1.02] transition-transform duration-700 rounded-sm">
               <img src="/images/redesign/hero.png" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
@@ -224,12 +224,12 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-background px-6 py-20 text-foreground">
-        <div className="absolute top-0 right-0 w-1/2 h-full bg-blue-500/10 blur-[150px] pointer-events-none" />
+      <section className="relative overflow-hidden bg-background px-4 py-12 text-foreground sm:px-6 sm:py-20">
+        <div className="pointer-events-none absolute right-0 top-0 h-full w-1/2 bg-blue-500/10 blur-[150px]" />
 
-        <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-24 items-center">
-            <div className="space-y-10 order-2 lg:order-1">
+        <div className="mx-auto max-w-6xl">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
+            <div className="order-2 space-y-7 lg:order-1 lg:space-y-10">
               <div className="inline-block rounded-sm border border-border px-3 py-1 text-[10px] uppercase tracking-widest text-muted-foreground">
                 Your Space Hub
               </div>
@@ -259,7 +259,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section className="px-6 py-20 bg-background text-foreground text-center space-y-16">
+      <section className="space-y-10 bg-background px-4 py-12 text-center text-foreground sm:space-y-16 sm:px-6 sm:py-20">
         <h2 className="text-5xl md:text-9xl font-normal tracking-tighter leading-none text-foreground">
           Creators. audience. <br /> <span className="italic font-medium lowercase text-muted-foreground">Nothing in between.</span>
         </h2>
@@ -274,9 +274,9 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section className="px-6 py-20 bg-muted/30 border-y border-border">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col lg:flex-row items-baseline justify-between mb-24 gap-6">
+      <section className="border-y border-border bg-muted/30 px-4 py-12 sm:px-6 sm:py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-baseline justify-between gap-4 sm:mb-16 lg:flex-row lg:gap-6">
             <h2 className="text-4xl text-foreground md:text-7xl font-normal tracking-tight">One platform. <br /> Every product.</h2>
             <p className="max-w-sm text-base text-muted-foreground">From digital assets to physical goods, we provide the infrastructure for every kind of creator.</p>
           </div>
@@ -320,7 +320,7 @@ export default function LandingPage() {
                 color: "text-foreground"
               }
             ].map((feature, i) => (
-              <div key={i} className="group p-12 bg-background hover:bg-muted/10 transition-all duration-500 space-y-8 flex flex-col h-full relative overflow-hidden">
+              <div key={i} className="group relative flex h-full flex-col space-y-5 overflow-hidden bg-background p-6 transition-all duration-500 hover:bg-muted/10 sm:space-y-7 sm:p-8 lg:space-y-8 lg:p-10">
                 <div className={`w-14 h-14 flex items-center justify-center rounded-sm bg-muted/50 transition-colors group-hover:bg-background ${feature.color}`}>
                   <feature.icon className="w-7 h-7" />
                 </div>
@@ -342,14 +342,14 @@ export default function LandingPage() {
 
       <CurrencyPayoutSection />
 
-      <section className="px-6 py-16 bg-background border-b border-border">
-        <div className="max-w-7xl mx-auto space-y-20">
+      <section className="border-b border-border bg-background px-4 py-12 sm:px-6 sm:py-16">
+        <div className="mx-auto max-w-7xl space-y-10 sm:space-y-14">
           <div className="text-center">
-            <h2 className="text-5xl text-foreground md:text-6xl font-normal tracking-tighter">Trusted by the best</h2>
+            <h2 className="text-4xl font-normal tracking-tighter text-foreground sm:text-5xl md:text-6xl">Trusted by the best</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-border">
             {TESTIMONIALS.map((t, i) => (
-              <div key={i} className="bg-background p-10 flex flex-col justify-between space-y-8 h-full">
+              <div key={i} className="flex h-full flex-col justify-between space-y-6 bg-background p-6 sm:p-8 lg:p-10">
                 <p className="text-base font-light italic leading-relaxed text-foreground">"{t.quote}"</p>
                 <div className="space-y-1">
                   <div className="font-bold text-sm tracking-widest uppercase text-foreground">{t.author}</div>
@@ -361,13 +361,13 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section className="relative group overflow-hidden bg-muted/30 px-6 py-20">
-        <div className="absolute inset-0 bg-gradient-to-br from-muted via-background to-muted/40 pointer-events-none transition-transform duration-1000 scale-[1.01] group-hover:scale-100" />
-        <div className="relative z-10 mx-auto max-w-5xl space-y-12 text-center text-foreground">
-          <h2 className="text-5xl md:text-8xl font-normal tracking-tighter leading-none italic text-foreground">
+      <section className="group relative overflow-hidden bg-muted/30 px-4 py-12 sm:px-6 sm:py-20">
+        <div className="pointer-events-none absolute inset-0 scale-[1.01] bg-gradient-to-br from-muted via-background to-muted/40 transition-transform duration-1000 group-hover:scale-100" />
+        <div className="relative z-10 mx-auto max-w-5xl space-y-8 text-center text-foreground sm:space-y-12">
+          <h2 className="text-4xl font-normal italic leading-none tracking-tighter text-foreground sm:text-5xl md:text-8xl">
             Ready to rule your house?
           </h2>
-          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+          <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
             <Button variant="secondary" size="lg">
               Get Started Now
             </Button>
