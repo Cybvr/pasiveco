@@ -107,12 +107,12 @@ export default function LandingPage() {
         </div>
 
         <div className="relative z-10 flex w-full max-w-4xl flex-col items-center space-y-6 text-center sm:space-y-8">
-          <h1 className="text-5xl sm:text-7xl md:text-8xl font-normal leading-none sm:leading-[0.85] tracking-tighter text-foreground transition-all">
-            <span className="block italic font-light text-muted-foreground">Your house</span>
-            <span className="block -mt-1 text-foreground sm:-mt-3">Your rules</span>
+          <h1 className="text-[40px] font-bold leading-[1.15] tracking-normal text-foreground transition-all sm:text-[60px] md:text-[72px]">
+            <span className="block text-foreground">Your house</span>
+            <span className="block text-foreground">Your rules</span>
           </h1>
 
-          <p className="max-w-md text-base font-medium leading-tight text-muted-foreground md:text-lg">
+          <p className="max-w-3xl text-[18px] font-normal leading-relaxed text-muted-foreground md:text-[20px]">
             Build a business you own, with direct fan access and native commerce tools.
           </p>
 
@@ -209,14 +209,14 @@ export default function LandingPage() {
           </div>
 
           <div className="min-w-0 space-y-5 sm:space-y-8">
-            <h2 className="text-3xl font-normal leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
-              Creativity <span className="block text-muted-foreground">powered</span> <span className="italic font-light text-foreground">by fandom</span>
+            <h2 className="text-[30px] leading-tight tracking-normal text-foreground sm:text-[40px] md:text-[48px] lg:text-[56px]">
+              Creativity <span className="block text-muted-foreground">powered</span> <span className="text-foreground">by fandom</span>
             </h2>
-            <p className="max-w-lg text-base text-muted-foreground leading-relaxed">
+            <p className="max-w-lg text-[16px] text-muted-foreground leading-relaxed">
               Pasive is more than a platform. It's an ecosystem for creators to build deep, direct relationships with their most passionate audience.
             </p>
             <div className="flex items-center gap-4 pt-2 sm:gap-6 sm:pt-4">
-              <Link href="/about" className="group flex w-fit max-w-full items-center gap-2 text-base font-medium text-foreground transition-colors hover:text-foreground sm:text-lg">
+              <Link href="/about" className="group flex w-fit max-w-full items-center gap-2 text-[16px] font-medium text-foreground transition-colors hover:text-foreground sm:text-lg">
                 Learn our mission <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -233,10 +233,10 @@ export default function LandingPage() {
               <div className="inline-block rounded-sm border border-border px-3 py-1 text-[10px] uppercase tracking-widest text-muted-foreground">
                 Your Space Hub
               </div>
-              <h2 className="text-4xl text-foreground md:text-7xl font-normal tracking-tighter leading-none">
+              <h2 className="text-[32px] leading-tight tracking-normal text-foreground md:text-[60px]">
                 Build <br /> vibrant <br /> spaces
               </h2>
-              <p className="max-w-md text-base font-light leading-relaxed text-muted-foreground">
+              <p className="max-w-md text-[16px] font-light leading-relaxed text-muted-foreground">
                 Bring your audience together in one place. Your content, discussions, and digital products all delivered directly to your dedicated space.
               </p>
               <div className="pt-6 grid grid-cols-2 gap-8">
@@ -260,12 +260,12 @@ export default function LandingPage() {
       </section>
 
       <section className="space-y-10 bg-background px-4 py-12 text-center text-foreground sm:space-y-16 sm:px-6 sm:py-20">
-        <h2 className="text-5xl md:text-9xl font-normal tracking-tighter leading-none text-foreground">
-          Creators. audience. <br /> <span className="italic font-medium lowercase text-muted-foreground">Nothing in between.</span>
+        <h2 className="text-[40px] leading-tight tracking-normal text-foreground sm:text-[56px] md:text-[72px]">
+          Creators. audience. <br /> <span className="text-muted-foreground">Nothing in between.</span>
         </h2>
 
         <div className="max-w-xl mx-auto space-y-8">
-          <p className="text-base text-muted-foreground leading-relaxed">
+          <p className="text-[16px] text-muted-foreground leading-relaxed">
             Pasive removes the friction between creation and monetization. Your followers become your patrons instantly.
           </p>
           <Button size="lg">
@@ -277,8 +277,8 @@ export default function LandingPage() {
       <section className="border-y border-border bg-muted/30 px-4 py-12 sm:px-6 sm:py-20">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-baseline justify-between gap-4 sm:mb-16 lg:flex-row lg:gap-6">
-            <h2 className="text-4xl text-foreground md:text-7xl font-normal tracking-tight">One platform. <br /> Every product.</h2>
-            <p className="max-w-sm text-base text-muted-foreground">From digital assets to physical goods, we provide the infrastructure for every kind of creator.</p>
+            <h2 className="text-[32px] leading-tight tracking-normal text-foreground sm:text-[48px] md:text-[60px]">One platform. <br /> Every product.</h2>
+            <p className="max-w-sm text-[16px] text-muted-foreground">From digital assets to physical goods, we provide the infrastructure for every kind of creator.</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border">
@@ -325,11 +325,11 @@ export default function LandingPage() {
                   <feature.icon className="w-7 h-7" />
                 </div>
                 <div className="space-y-4 flex-grow">
-                  <h3 className="text-2xl font-normal tracking-tight text-foreground">{feature.title}</h3>
-                  <p className="text-base leading-relaxed text-muted-foreground">{feature.desc}</p>
+                  <h3 className="text-[18px] tracking-normal text-foreground sm:text-[20px]">{feature.title}</h3>
+                  <p className="text-[16px] leading-relaxed text-muted-foreground">{feature.desc}</p>
                 </div>
                 <div className="pt-6">
-                  <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-muted-foreground transition-colors group-hover:text-foreground">
+                  <div className="flex items-center gap-2 text-xs font-sans uppercase tracking-wide text-muted-foreground transition-colors group-hover:text-foreground">
                     Start selling <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </div>
@@ -345,12 +345,12 @@ export default function LandingPage() {
       <section className="border-b border-border bg-background px-4 py-12 sm:px-6 sm:py-16">
         <div className="mx-auto max-w-7xl space-y-10 sm:space-y-14">
           <div className="text-center">
-            <h2 className="text-4xl font-normal tracking-tighter text-foreground sm:text-5xl md:text-6xl">Trusted by the best</h2>
+            <h2 className="text-[32px] tracking-normal text-foreground sm:text-[40px] md:text-[52px]">Trusted by the best</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-border">
             {TESTIMONIALS.map((t, i) => (
               <div key={i} className="flex h-full flex-col justify-between space-y-6 bg-background p-6 sm:p-8 lg:p-10">
-                <p className="text-base font-light italic leading-relaxed text-foreground">"{t.quote}"</p>
+                <p className="text-[16px] font-light italic leading-relaxed text-foreground">"{t.quote}"</p>
                 <div className="space-y-1">
                   <div className="font-bold text-sm tracking-widest uppercase text-foreground">{t.author}</div>
                   <div className="text-xs text-muted-foreground uppercase">{t.role}</div>
@@ -364,14 +364,14 @@ export default function LandingPage() {
       <section className="group relative overflow-hidden bg-muted/30 px-4 py-12 sm:px-6 sm:py-20">
         <div className="pointer-events-none absolute inset-0 scale-[1.01] bg-gradient-to-br from-muted via-background to-muted/40 transition-transform duration-1000 group-hover:scale-100" />
         <div className="relative z-10 mx-auto max-w-5xl space-y-8 text-center text-foreground sm:space-y-12">
-          <h2 className="text-4xl font-normal italic leading-none tracking-tighter text-foreground sm:text-5xl md:text-8xl">
+          <h2 className="text-[36px] leading-tight tracking-normal text-foreground sm:text-[48px] md:text-[72px]">
             Ready to rule your house?
           </h2>
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
             <Button variant="secondary" size="lg">
               Get Started Now
             </Button>
-            <span className="text-base text-muted-foreground">Join {displayCount} creators today</span>
+            <span className="text-[16px] text-muted-foreground">Join {displayCount} creators today</span>
           </div>
         </div>
         {/* Decorative elements */}

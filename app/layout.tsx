@@ -1,11 +1,17 @@
 import localFont from 'next/font/local'
-import { EB_Garamond, Libre_Baskerville } from 'next/font/google'
+import { DM_Sans, EB_Garamond, Libre_Baskerville } from 'next/font/google'
 import '@/styles/globals.css'
 import type { Metadata } from 'next'
 import ClientLayout from './ClientLayout'
 import { ThemeProvider } from 'next-themes'
 import { Toaster } from '@/components/ui/toaster'
 import ConsentAnalytics from '@/components/common/ConsentAnalytics'
+
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  variable: '--font-dm-sans',
+  display: 'swap',
+})
 
 const garamond = EB_Garamond({
   subsets: ['latin'],
@@ -87,7 +93,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${aeonik.variable} ${chunko.variable} ${garamond.variable} ${baskerville.variable} font-sans antialiased font-normal`}>
+      <body className={`${aeonik.variable} ${chunko.variable} ${garamond.variable} ${baskerville.variable} ${dmSans.variable} font-sans antialiased font-normal`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
