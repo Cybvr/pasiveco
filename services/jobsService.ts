@@ -53,7 +53,7 @@ export interface JobApplication {
 
 const JOBS_COLLECTION = 'jobs';
 const APPLICATIONS_COLLECTION = 'job_applications';
-const ADMIN_EMAIL = 'hello@pasive.cc';
+const ADMIN_EMAIL = 'info@visualcns.com';
 
 const usernameFromEmail = (email: string) =>
   email

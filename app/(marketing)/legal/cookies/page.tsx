@@ -12,7 +12,7 @@ export default function CookiePolicy() {
         {
           heading: "1. Who operates Pasive",
           paragraphs: [
-            "Pasive is a product of VisualCoreNineSystems (http://visualhq.space). References to Pasive, we, us, or our in this Cookie Policy mean the Pasive product and the team operating it through VisualCoreNineSystems.",
+            "Pasive is a product of VisualCNS (https://visualcns.com). References to Pasive, we, us, or our in this Cookie Policy mean the Pasive product and the team operating it through VisualCNS.",
           ],
         },
         {
@@ -64,7 +64,7 @@ export default function CookiePolicy() {
         {
           heading: "7. Contact",
           paragraphs: [
-            "If you have questions about our use of cookies or similar technologies, contact admin@pasive.cc.",
+            "If you have questions about our use of cookies or similar technologies, contact info@visualcns.com.",
           ],
         },
       ]}

@@ -12,7 +12,7 @@ export default function Terms() {
         {
           heading: "1. Who operates Pasive",
           paragraphs: [
-            "Pasive is a product of VisualCoreNineSystems (http://visualhq.space). References to Pasive, we, us, or our in these Terms mean the Pasive product and the team operating it through VisualCoreNineSystems.",
+            "Pasive is a product of VisualCNS (https://visualcns.com). References to Pasive, we, us, or our in these Terms mean the Pasive product and the team operating it through VisualCNS.",
           ],
         },
         {
@@ -104,7 +104,7 @@ export default function Terms() {
           heading: "13. Changes to these terms and contact",
           paragraphs: [
             "We may update these terms from time to time. Continued use of Pasive after changes become effective means you accept the revised terms.",
-            "Questions about these terms can be sent to admin@pasive.cc.",
+            "Questions about these terms can be sent to info@visualcns.com.",
           ],
         },
       ]}

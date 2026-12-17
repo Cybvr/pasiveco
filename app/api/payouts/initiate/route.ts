@@ -34,7 +34,7 @@ export async function POST(request: NextRequest) {
         address: cryptoWallet,
         network: cryptoNetwork,
         reference: `payout_${userId}_${Date.now()}`,
-        email: email || 'hello@pasive.cc'
+        email: email || 'info@visualcns.com'
       })
       transferData = result?.data || {}
     } else {

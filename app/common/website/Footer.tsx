@@ -122,22 +122,22 @@ const Footer = () => {
                 <p>
                   © {currentYear} Pasive. All rights reserved. Pasive is a product of{" "}
                   <a
-                    href="http://visualhq.space"
+                    href="https://visualcns.com"
                     target="_blank"
                     rel="noreferrer"
                     className="font-medium text-foreground/80 transition-colors hover:text-foreground"
                   >
-                    VisualCoreNineSystems
+                    VisualCNS
                   </a>
                   .
                 </p>
               </div>
               <div className="flex flex-wrap items-center justify-center gap-3">
                 <a
-                  href="mailto:hello@pasive.cc"
+                  href="mailto:info@visualcns.com"
                   className="text-sm text-foreground/60 transition-colors hover:text-foreground"
                 >
-                  hello@pasive.cc
+                  info@visualcns.com
                 </a>
                 <a
                   href="https://wa.me/message/FTFCG66XC4J2O1"

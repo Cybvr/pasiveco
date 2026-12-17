@@ -24,6 +24,12 @@ const nextConfig = {
   },
 
   devIndicators: false,
+  async redirects() {
+    return [
+      { source: '/dettydecember', destination: '/events', permanent: false },
+      { source: '/DettyDecember', destination: '/events', permanent: false },
+    ]
+  },
   experimental: {
   },
   webpack: (config) => {

@@ -12,13 +12,13 @@ export default function DataDeletionInstructions() {
         {
           heading: "1. Who operates Pasive",
           paragraphs: [
-            "Pasive is a product of VisualCoreNineSystems (http://visualhq.space). References to Pasive, we, us, or our on this page mean the Pasive product and the team operating it through VisualCoreNineSystems.",
+            "Pasive is a product of VisualCNS (https://visualcns.com). References to Pasive, we, us, or our on this page mean the Pasive product and the team operating it through VisualCNS.",
           ],
         },
         {
           heading: "2. How to request deletion",
           paragraphs: [
-            "To request deletion of your personal data, email admin@pasive.cc from the email address connected to your Pasive account or include enough information for us to identify your account.",
+            "To request deletion of your personal data, email info@visualcns.com from the email address connected to your Pasive account or include enough information for us to identify your account.",
           ],
           bullets: [
             "Use the subject line: Data Deletion Request.",
@@ -56,7 +56,7 @@ export default function DataDeletionInstructions() {
         {
           heading: "6. Contact",
           paragraphs: [
-            "Questions about data deletion can be sent to admin@pasive.cc.",
+            "Questions about data deletion can be sent to info@visualcns.com.",
           ],
         },
       ]}

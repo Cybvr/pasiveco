@@ -82,6 +82,7 @@ const Header = ({ isMenuOpen = false, setIsMenuOpen = () => {}, overlay = false 
               <Link href="/" className={`flex items-center transition-colors hover:opacity-80 ${navTextClass}`}>
                 <img src="/images/logo.svg" alt="Logo" className="w-6 h-6" />
                 <span className={`ml-2 translate-y-[1px] text-2xl font-chunko ${navTextClass}`}>PASIVE</span>
+                <span className={`ml-1.5 translate-y-[3px] text-[10px] font-semibold tracking-widest opacity-70 ${navTextClass}`}>BY VISUALCNS</span>
               </Link>
 
               {/* Desktop Nav */}
