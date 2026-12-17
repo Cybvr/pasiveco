@@ -5,6 +5,7 @@ import { useAuth } from '@/context/AuthContext';
 import UserMenu from '@/app/common/dashboard/user-menu';
 import AuthModal from '@/app/common/AuthModal';
 import Link from 'next/link';
+import PasiveLockup from '@/components/common/PasiveLockup';
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { featuresService, Feature } from '@/services/featuresService';
@@ -80,11 +81,7 @@ const Header = ({ isMenuOpen = false, setIsMenuOpen = () => {}, overlay = false 
 
               {/* Logo */}
               <Link href="/" className={`flex items-center transition-colors hover:opacity-80 ${navTextClass}`}>
-                <img src="/images/logo.svg" alt="Logo" className="w-6 h-6" />
-                <span className="ml-2 flex flex-col leading-none">
-                  <span className={`text-2xl font-chunko leading-none ${navTextClass}`}>PASIVE</span>
-                  <span className={`-mt-1 text-[9px] font-semibold leading-none tracking-widest opacity-70 ${navTextClass}`}>BY VISUALCNS</span>
-                </span>
+                <PasiveLockup />
               </Link>
 
               {/* Desktop Nav */}

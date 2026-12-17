@@ -1,6 +1,7 @@
 "use client"
 
 import { Instagram, Twitter, Youtube } from "lucide-react"
+import PasiveLockup from "@/components/common/PasiveLockup"
 import { useEffect, useState } from "react"
 import { featuresService, Feature } from "@/services/featuresService"
 import { solutionsService, Solution } from "@/services/solutionsService"
@@ -39,12 +40,7 @@ const Footer = () => {
     <footer className="dark bg-background px-4 py-16 text-foreground sm:px-6 lg:px-8">
       <div className="-mx-4 border-b border-foreground/15 px-4 pb-8 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="mx-auto w-full max-w-7xl">
-          <div className="flex items-start gap-[0.12em] text-[clamp(64px,14vw,176px)]" aria-label="Pasive by VisualCNS">
-            <img src="/images/logow.svg" alt="" className="block h-[0.72em] w-[0.72em]" />
-            <div className="flex flex-col">
-              <span className="block font-chunko leading-[0.72]">PASIVE</span>
-              <span className="mt-[0.35em] text-[max(10px,0.13em)] font-semibold leading-none tracking-[0.35em] opacity-70">BY VISUALCNS</span>
-            </div>
+          <PasiveLockup className="text-[clamp(48px,12vw,160px)]" />
           </div>
         </div>
       </div>
