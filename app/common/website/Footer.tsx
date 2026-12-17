@@ -39,9 +39,12 @@ const Footer = () => {
     <footer className="dark bg-background px-4 py-16 text-foreground sm:px-6 lg:px-8">
       <div className="-mx-4 border-b border-foreground/15 px-4 pb-8 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="mx-auto w-full max-w-7xl">
-          <div className="flex items-center gap-[2vw]">
-            <img src="/images/logow.svg" alt="" className="h-[14vw] w-[14vw] max-h-48 max-w-48" />
-            <span className="font-chunko leading-none text-[17vw] lg:text-[13rem]">PASIVE</span>
+          <div className="flex items-start gap-[0.12em] text-[clamp(64px,14vw,176px)]" aria-label="Pasive by VisualCNS">
+            <img src="/images/logow.svg" alt="" className="block h-[0.72em] w-[0.72em]" />
+            <div className="flex flex-col">
+              <span className="block font-chunko leading-[0.72]">PASIVE</span>
+              <span className="mt-[0.35em] text-[max(10px,0.13em)] font-semibold leading-none tracking-[0.35em] opacity-70">BY VISUALCNS</span>
+            </div>
           </div>
         </div>
       </div>
