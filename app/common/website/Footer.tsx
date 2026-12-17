@@ -41,7 +41,6 @@ const Footer = () => {
       <div className="-mx-4 border-b border-foreground/15 px-4 pb-8 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="mx-auto w-full max-w-7xl">
           <PasiveLockup className="text-[clamp(48px,12vw,160px)]" />
-          </div>
         </div>
       </div>
 
