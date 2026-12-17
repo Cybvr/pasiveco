@@ -35,17 +35,14 @@ const Footer = () => {
     void fetchData()
   }, [])
 
-  const footerLogo = "/images/pasivelogowhite.png"
-
   return (
     <footer className="dark bg-background px-4 py-16 text-foreground sm:px-6 lg:px-8">
       <div className="-mx-4 border-b border-foreground/15 px-4 pb-8 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="mx-auto w-full max-w-7xl">
-          <img
-            src={footerLogo}
-            alt="Pasive Logo"
-            className="block h-auto w-full"
-          />
+          <div className="flex items-center gap-[2vw]">
+            <img src="/images/logow.svg" alt="" className="h-[14vw] w-[14vw] max-h-48 max-w-48" />
+            <span className="font-chunko leading-none text-[17vw] lg:text-[13rem]">PASIVE</span>
+          </div>
         </div>
       </div>
 
